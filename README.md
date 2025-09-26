@@ -1,6 +1,6 @@
 # Dashboard Project - The Odin Project
 
-![Dashboard Preview](https://placehold.co/800x400/2c80d9/ffffff?text=Dashboard+Preview)
+<img width="1907" height="820" alt="لقطة الشاشة 2025-09-26 091416" src="https://github.com/user-attachments/assets/531278c7-1fee-4139-b9c8-196d06c46db5" />
 
 A professional dashboard layout built with HTML and CSS Grid, following the design specifications from The Odin Project curriculum.
 
